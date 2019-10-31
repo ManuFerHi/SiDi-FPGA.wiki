@@ -6,3 +6,4 @@
 ## Overview ##
 
   * [Getting started with your SiDi](GettingStarted)
+  * [The board](TheBoard)
