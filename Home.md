@@ -2,3 +2,7 @@
 <p>The SiDi board was designed to implement classic computers like the Amiga, Atari ST(E) or other computers using modern hardware. But it equally well supports console as Master System, Nintendo NES, SNES, Genesis and many many more ...</p>
 <p>The SiDi board It is a project derived from MIST FPGA, and many texts presented here are original MIST repo.</p>
 <p>The SiDi board is not about emulation. It's about the <a href="wiki/WhatIsThis">re-implementation of the original hardware itself in so-called FPGAs</a>.</p>
+
+## Overview ##
+
+  * [Getting started with your SiDi](GettingStarted)
