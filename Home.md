@@ -7,3 +7,4 @@
 
   * [Getting started with your SiDi](GettingStarted)
   * [The board](TheBoard)
+  * [Visit the forum section (Spanish foro)](http://http://www.forofpga.es/)
