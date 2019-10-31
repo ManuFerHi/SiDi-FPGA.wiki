@@ -13,7 +13,7 @@ To set up your board, you will need:
 
 # 1. Prepare the SD card
 
-To set up your MiST FPGA board for the first time, we recommend using the MENU core. Download the MENU core and rename it to core.rbf, download MIST.INI file
+To set up your MiST FPGA board for the first time, we recommend using the MENU core. Download the [MENU core](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Core/menu/release) and rename it to core.rbf, download [MIST.INI](https://github.com/ManuFerHi/SiDi-FPGA/blob/master/Firmware/mist.ini) file.
 
 You need to place in the root directory of your FAT-formatted SD card: core.rbf and mist.ini
 
