@@ -1,14 +1,14 @@
-* **[Home](https://github.com/ManuFerHi/SiDi-FPGA/wiki)**
-  * **SiDi User Guide**
-    * [What is it?](WhatIsThis)
-    * [Board overview](TheBoard)
-    * [Peripherals](Peripherals)
-    * [Joystick mapping](USBJoystickMapping)
-    * [Tested Monitors](VGAmonitors)
-    * [Setting up an ini file](DocIni)
-    * [Installing firmware](HowToInstallTheFirmware)
-    * [Troubleshooting](Troubleshooting)
-    * [Projects it is based on](ContriButions)
+**[Home](https://github.com/ManuFerHi/SiDi-FPGA/wiki)**
+*  **SiDi User Guide**
+   * [What is it?](WhatIsThis)
+   * [Board overview](TheBoard)
+   * [Peripherals](Peripherals)
+   * [Joystick mapping](USBJoystickMapping)
+   * [Tested Monitors](VGAmonitors)
+   * [Setting up an ini file](DocIni)
+   * [Installing firmware](HowToInstallTheFirmware)
+   * [Troubleshooting](Troubleshooting)
+   * [Projects it is based on](ContriButions)
   * **User Guides of SiDi cores**
     * [Current status](CoreStatus)
     * [Joy/Keyboard/On-board Shortcuts](JoystickShortcuts)
