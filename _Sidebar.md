@@ -15,3 +15,4 @@
   * **Menu core**
     * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release)
     * [Atari ST](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/AtariST)
+    * [C64](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/C64)
