@@ -13,5 +13,5 @@
     * [Current status](CoreStatus)
     * [Joy/Keyboard/On-board Shortcuts](JoystickShortcuts)
   * **Menu core**
-    * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Core/menu/release)
-    * [Atari ST](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Core/AtariST)
+    * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release)
+    * [Atari ST](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/AtariST)
