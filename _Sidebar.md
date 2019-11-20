@@ -12,7 +12,7 @@
   * **User Guides of SiDi cores**
     * [Current status](CoreStatus)
     * [Joy/Keyboard/On-board Shortcuts](JoystickShortcuts)
-  * **Menu core**
+  * **Cores**
     * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release)
     * [Atari ST](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/AtariST)
     * [C64](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/C64)
