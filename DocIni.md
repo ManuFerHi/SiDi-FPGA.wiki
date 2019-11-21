@@ -46,18 +46,9 @@ Support is core specific; currently it is used by the ST, Amiga, Colecovision, V
 
 For more details see [Scart cable](ScartCable).
 
-## joystick0_prefer_db9 ##
-
-If set to 1, it disables joystick0 reordering. Default value is 0.
-Joystick reordering is used when one or more USB joystick devices are detected, and it moves any DB9 - connected devices to joystick numbers 3, 4, etc. When this setting is enabled, it allows use of a real Amiga DB9 mouse even if USB devices are present.
-
 ## joystick_remap ##
 
 Joystick remapping allows to rearrange the joystick/gamepad buttons. More information can be found [here](USBJoystickMapping).
-
-## led_animation ##
-
-If set to 1, the four LEDs on the bottom side of the MIST V1.3+ boards (some sold in clear cases) show some knight rider like animation.
 
 ## ypbpr ##
 
