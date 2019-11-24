@@ -13,6 +13,7 @@
     * [Current status](CoreStatus)
     * [Joy/Keyboard/On-board Shortcuts](JoystickShortcuts)
   ### Cores
+
     * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release)
   * **Computers**
     * [Amiga](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Amiga)
