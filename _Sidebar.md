@@ -16,11 +16,11 @@
 
    * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release)
   * **Computer**
-    * [Amiga](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Amiga)
-    * [Atari ST](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/AtariST)
-    * [C64](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/C64)
-    * [ZX Spectrum](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/ZX%20Spectrum)
-    * [Amstrad CPC](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Amstrad%20CPC)
-    * [MSX](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/MSX)
+    * [Amiga](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Amiga)
+    * [Atari ST](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/AtariST)
+    * [C64](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/C64)
+    * [ZX Spectrum](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum)
+    * [Amstrad CPC](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Amstrad%20CPC)
+    * [MSX](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MSX)
   * **Console**
-    * [SNES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/SNES)
+    * [SNES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
