@@ -1,4 +1,4 @@
-### [Home](https://github.com/ManuFerHi/SiDi-FPGA/wiki)**
+### [Home](https://github.com/ManuFerHi/SiDi-FPGA/wiki)
 *  **SiDi User Guide**
    * [What is it?](WhatIsThis)
    * [Board overview](TheBoard)
@@ -14,7 +14,7 @@
     * [Joy/Keyboard/On-board Shortcuts](JoystickShortcuts)
   ### Cores
 
-  *  * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release)
+    * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release)
   * **Computers**
     * [Amiga](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Amiga)
     * [Atari ST](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/AtariST)
