@@ -32,5 +32,5 @@
   ### Hardware development
 
   * [Compiling firmware](HowToCompileTheFirmware)
-  * [Pin usage on the FPGA](Pins)
-  * [Schematics and PCB](Board13)  
+  * [Pin usage on the FPGA](https://github.com/ManuFerHi/SiDi-FPGA/blob/master/Hardware/InOuts%20SiDi.xlsx)
+  * [Schematics](https://github.com/ManuFerHi/SiDi-FPGA/blob/master/Hardware/SiDi_schematic.pdf)
