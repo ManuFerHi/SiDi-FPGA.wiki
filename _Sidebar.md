@@ -28,4 +28,9 @@
     * [Genesis / Megadrive](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GENESIS)
     * [Sega Master System](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SMS)
     * [NES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NES)
-    
+
+  ### Hardware development
+
+  * [Compiling firmware](HowToCompileTheFirmware)
+  * [Pin usage on the FPGA](Pins)
+  * [Schematics and PCB](Board13)  
