@@ -35,3 +35,4 @@
   * [Pin usage on the FPGA](https://github.com/ManuFerHi/SiDi-FPGA/blob/master/Hardware/InOuts%20SiDi.xlsx)
   * [Schematics](https://github.com/ManuFerHi/SiDi-FPGA/blob/master/Hardware/SiDi_schematic.pdf)
   * [MiniDIN video pinout](https://github.com/ManuFerHi/SiDi-FPGA/blob/master/Hardware/MiniDIN-9_pinout.jpg)
+  * [Serial port pinout](https://github.com/ManuFerHi/SiDi-FPGA/blob/master/Hardware/serialport.PNG)
