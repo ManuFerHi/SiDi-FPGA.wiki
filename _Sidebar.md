@@ -30,6 +30,9 @@
     * [Sega Master System](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SMS)
     * [NES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NES)
 
+  ### Hardware add-ons
+  *[Scart cable](ScartCable)
+
   ### Hardware development
 
   * [Compiling firmware](HowToCompileTheFirmware)
