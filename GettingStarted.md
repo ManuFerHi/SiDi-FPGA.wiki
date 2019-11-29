@@ -56,4 +56,4 @@ To install more cores:
 
 If you don´t want menu core delete it, must be rename any core to core.rbf to make that default startup core.
 
-You can use mist.ini file for change some default options in mist firmware, see [ini.mist](DocIni)
+You can use mist.ini file for change some default options in mist firmware, see [mist.ini](DocIni)
