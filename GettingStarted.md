@@ -53,3 +53,5 @@ To install more cores:
 2. See the instructions of each core, many cores need extra files in the root directory like * .rom , if this is the case, download the necessary file and copy it to the sd root directory.
 3. Insert SD in to SiDi and power on.
 4. Now you can see in your menu core the new cores available.
+
+If you don´t want menu core delete it, must be rename any core to core.rbf to make that default startup core.
