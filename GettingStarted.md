@@ -28,7 +28,6 @@ Once your SD card is ready, connect the components in the following order:
 3. Connect PSU 5V to SiDi (microUSB input or barrel input).
 4. Switch the board on.
 
-You see this screen.
 
 
 
