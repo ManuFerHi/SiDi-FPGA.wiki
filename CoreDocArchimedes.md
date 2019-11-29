@@ -15,10 +15,9 @@ If someone has an MMC/SD card driver/podule then please mention it in the forums
 
 # Links #
 
-  * [Core binaries](https://github.com/mist-devel/mist-binaries/tree/master/cores/archimedes)
+  * [Core binaries](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Archimedes)
   * [Source code](https://github.com/mist-devel/mist-board/tree/master/cores/archie)
   * [The Amber CPU core](http://opencores.org/project,amber)
-  * [Alternative core binary reportedly working on later MIST revisions](http://www.mediafire.com/file/1myv3d7jvd3jh4v/archimedes140MHZ.rar)
 
 # Installation #
 
