@@ -23,7 +23,9 @@ Most cores currently support RGB 15khz, but some still do not have support such 
 ## The cable ##
 
 Matching cables can be bought e.g. from ManuFerHi 
+
 VGA to SCART cable > https://manuferhi.com/p/cable-rgb-scart-zx-uno-vga-2m-mist-and-mister
+
 DIN9 to SCART cable > https://manuferhi.com/p/din9-to-scart-cable
 
 SCART TVs expect at least five signals: The three analogue colour
