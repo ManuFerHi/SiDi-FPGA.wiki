@@ -18,6 +18,7 @@
   * **Computer**
     * [Amiga](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Amiga)
     * [Atari ST](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/AtariST)
+    * [Acorn Archimedes](CoreDocArchimedes)
     * [Mistery / Atari ST/STe](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Mistery)
     * [C64](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/C64)
     * [ZX Spectrum](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum)
