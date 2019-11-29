@@ -31,7 +31,7 @@
     * [NES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NES)
 
   ### Hardware add-ons
-  *[Scart cable](ScartCable)
+  * [Scart cable](ScartCable)
 
   ### Hardware development
 
