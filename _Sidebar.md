@@ -24,6 +24,7 @@
     * [ZX Spectrum](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum)
     * [Amstrad CPC](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Amstrad%20CPC)
     * [MSX](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MSX)
+    * [Oric Atmos](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Oric)
   * **Console**
     * [Super Nintendo SNES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
     * [Genesis / Megadrive](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GENESIS)
