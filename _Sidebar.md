@@ -32,6 +32,9 @@
     * [Sega Master System](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SMS)
     * [NES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NES)
 
+  * **Arcade**
+    * [Jotego cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Jotego)
+
   ### Hardware add-ons
   * [Scart cable](ScartCable)
 
