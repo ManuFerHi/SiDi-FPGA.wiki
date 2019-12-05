@@ -29,6 +29,7 @@
   * **Console**
     * [Super Nintendo SNES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
     * [Genesis / Megadrive](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GENESIS)
+    * [PC-Engine / SuperGrafx](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/PCE)
     * [Sega Master System](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SMS)
     * [NES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NES)
 
