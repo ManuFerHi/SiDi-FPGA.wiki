@@ -32,6 +32,7 @@
     * [PC-Engine / SuperGrafx](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/PCE)
     * [Sega Master System](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SMS)
     * [NES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NES)
+    * [GameBoy](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GAMEBOY)
 
   * **Arcade**
     * [Jotego cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Jotego)
