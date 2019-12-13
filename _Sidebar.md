@@ -16,7 +16,7 @@
 
    * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release)
   * **Computer**
-    * [Amiga](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Amiga)
+    * [Amiga](CoreDocAmiga)
     * [Atari ST](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/AtariST)
     * [Acorn Archimedes](CoreDocArchimedes)
     * [Mistery / Atari ST/STe](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Mistery)
