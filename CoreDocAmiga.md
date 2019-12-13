@@ -5,6 +5,7 @@ This page has operating instructions for the Amiga core, which is a version of _
 # Links #
 
   * [Minimig AGA Source Code](https://github.com/rkrajnc/minimig-mist)
+  * [Download core for Mistica / SiDi](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Amiga)
 
 
 # Installation #
