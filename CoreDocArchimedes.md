@@ -69,7 +69,6 @@ The core itself is dual licensed LGPL/BSD.
 ## Desktop videos ##
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=h0TMT6Tp068' target='_blank'><img src='http://img.youtube.com/vi/h0TMT6Tp068/0.jpg' width='425' height=344 /></a>
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=YG_RhA6UBnk' target='_blank'><img src='http://img.youtube.com/vi/YG_RhA6UBnk/0.jpg' width='425' height=344 /></a>
 
 
 ---
