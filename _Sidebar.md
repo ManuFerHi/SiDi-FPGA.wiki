@@ -24,6 +24,7 @@
     * [Commodore VIC20](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/VIC20)
     * [ZX Spectrum](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum)
     * [Speccy 128K](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Speccy)
+    * [ZX8X](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX8X)
     * [Amstrad CPC](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Amstrad%20CPC)
     * [MSX](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MSX)
     * [Oric Atmos](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Oric)
