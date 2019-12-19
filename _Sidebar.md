@@ -29,6 +29,7 @@
     * [MSX](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MSX)
     * [Oric Atmos](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Oric)
     * [Sinclair QL](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/QL)
+    * [Apple Macintosh](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Plus_too)
   * **Console**
     * [Super Nintendo SNES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
     * [Genesis / Megadrive](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GENESIS)
