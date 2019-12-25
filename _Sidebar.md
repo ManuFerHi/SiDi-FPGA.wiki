@@ -21,6 +21,7 @@
     * [Acorn Archimedes](CoreDocArchimedes)
     * [Mistery / Atari ST/STe](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Mistery)
     * [Commodore C64](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/C64)
+    * [Commodore 16](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/C16)
     * [Commodore VIC20](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/VIC20)
     * [Commodore PET](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/PET2001)
     * [ZX Spectrum](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum)
