@@ -22,6 +22,7 @@
     * [Mistery / Atari ST/STe](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Mistery)
     * [Commodore C64](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/C64)
     * [Commodore VIC20](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/VIC20)
+    * [Commodore PET](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/PET2001)
     * [ZX Spectrum](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum)
     * [Speccy 128K](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Speccy)
     * [ZX8X](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX8X)
