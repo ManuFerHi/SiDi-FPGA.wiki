@@ -29,6 +29,7 @@
     * [ZX8X](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX8X)
     * [Amstrad CPC](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Amstrad%20CPC)
     * [MSX](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MSX)
+    * [BBC Micro](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/BBC)
     * [Oric Atmos](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Oric)
     * [Sinclair QL](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/QL)
     * [Apple Macintosh](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Plus_too)
