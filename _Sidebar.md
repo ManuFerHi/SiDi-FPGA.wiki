@@ -41,6 +41,7 @@
     * [Sega Master System](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SMS)
     * [NES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NES)
     * [GameBoy](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GAMEBOY)
+    * [ColecoVision](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/COLECOVISION)
     * [Astrocade](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Astrocade)
     * [Videopac/Odyssey](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/VIDEOPAC)
 
