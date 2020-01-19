@@ -52,6 +52,7 @@
   * **Arcade**
     * [Jotego cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Jotego)
     * [Gehstock cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Gehstock)
+    * [Bruno Silva collection for SiDi](https://github.com/eubrunosilva/SiDi)
 
   ### Hardware add-ons
   * [Scart cable](ScartCable)
