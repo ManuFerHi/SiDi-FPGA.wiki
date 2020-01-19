@@ -35,6 +35,7 @@
     * [Apple Macintosh](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Plus_too)
     * [Sam Coupe](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Sam%20Coupe)
     * [Atari800](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Atari800)
+    * [Mattel Aquarius](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MattelAquarius)
   * **Console**
     * [Super Nintendo SNES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
     * [Genesis / Megadrive](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GENESIS)
