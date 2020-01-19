@@ -33,6 +33,7 @@
     * [Oric Atmos](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Oric)
     * [Sinclair QL](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/QL)
     * [Apple Macintosh](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Plus_too)
+    * [Apple IIe](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/AppleIIe)
     * [Sam Coupe](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Sam%20Coupe)
     * [Atari800](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Atari800)
     * [Mattel Aquarius](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MattelAquarius)
