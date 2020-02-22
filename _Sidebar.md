@@ -48,6 +48,7 @@
     * [Astrocade](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Astrocade)
     * [Videopac/Odyssey](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/VIDEOPAC)
     * [Atari 2600](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/A2600)
+    * [Atari 5200](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/A5200)
 
   * **Arcade**
     * [Jotego cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Jotego)
