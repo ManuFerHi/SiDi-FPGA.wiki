@@ -191,7 +191,7 @@ Currently the MIST.INI file can only support up to four mappings, so make sure t
 ```joystick_remap=0583,2060,1,2,4,8,10,20,100,200,400,800,40,80```
 
 [Logitech F310 - SNES style button mapping]()
-```joystick_remap=046d,c216,1,2,4,8,200,20,10,100,400,800,0,0,40,80,0,0```
+```joystick_remap=046d,c216,1,2,4,8,100,10,20,200,400,800,0,0,40,80,0,0```
 
 [Dragonrise SNES gamepad]()
 ```joystick_remap=0079,0011,1,2,4,8,100,10,20,200,400,800,0,0,40,80```
