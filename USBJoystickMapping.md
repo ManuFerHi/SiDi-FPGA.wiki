@@ -196,6 +196,9 @@ Currently the MIST.INI file can only support up to four mappings, so make sure t
 [Dragonrise SNES gamepad]()
 ```joystick_remap=0079,0011,1,2,4,8,100,10,20,200,400,800,0,0,40,80```
 
+[Retro-Bit Official SEGA Mega Drive]()
+```joystick_remap=0079,0011,1,2,4,8,200,20,10,100,800,400,800,400,40,80,0,0```
+
 ## SNES iBuffalo - advanced examples ##
 ```
 # 90-degree rotation of gamepad (left = "up") 
