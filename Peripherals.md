@@ -5,7 +5,7 @@ The SiDi currently supports:
   * Power supply 5V
   * USB keyboards
   * USB mouse
-  * DB9 atari joysticks (2 buttons)
+  * DB9 atari joysticks (only for MiSTica)
   * MicroSD cards
   * VGA screens and TVs with scart or components input.
   * Speakers
@@ -42,7 +42,7 @@ These wireless combo devices are known to work:
 
 
 
-# Classic joysticks #
+# Classic joysticks # (only for MiSTica)
 
 Two classic C64/Atari/Amiga style joysticks with standard DB9 connector are fully supported. Two fire buttons are also supported on systems that support this. The joystick ports are provided with up to 100mA each so that auto fire functions and LEDs are supposed to work as expected.
 
