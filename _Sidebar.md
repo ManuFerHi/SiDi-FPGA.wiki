@@ -52,7 +52,7 @@
     * [Vectrex](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Vectrex)
 
   * **Arcade**
-    * [Jotego cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Jotego)
+    * [Jotego cores](https://github.com/jotego/jtbin/tree/master/sidi)
     * [Gehstock cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Gehstock)
     * [Bruno Silva collection for SiDi](https://github.com/eubrunosilva/SiDi)
 
