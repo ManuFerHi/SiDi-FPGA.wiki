@@ -2,5 +2,7 @@ Jotego has created the CPS1 core for Mist, SiDi and Mister, in its repository yo
 https://github.com/jotego/jtbin
 
 In this external download you can already find everything ready to copy and paste to your SD.
+
 MiSTica - https://mega.nz/file/thNjXKTb#R3FM3Ld2u4KHxXnv2WwIFsXbyAj0ExRzGLzwsrB1xm4
+
 SiDi - https://mega.nz/file/ppEz3apA#NDA1YbWadCtCgQThKlXaH4NGaLnHh7ajuoM9zt10OfE
