@@ -54,6 +54,7 @@
 
   * **Arcade**
     * [Jotego cores](https://github.com/jotego/jtbin/tree/master/sidi)
+    * [CPS1 from Jotego](CPS1 from Jotego)
     * [Gehstock cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Gehstock)
     * [Bruno Silva collection for SiDi](https://github.com/eubrunosilva/SiDi)
 
