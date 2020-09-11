@@ -39,6 +39,7 @@
     * [Atari800](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Atari800)
     * [Mattel Aquarius](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MattelAquarius)
     * [Color computer 3](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Coco)
+    * [TI99/4A](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/TI994A)
 
   * **Console**
     * [Super Nintendo SNES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
