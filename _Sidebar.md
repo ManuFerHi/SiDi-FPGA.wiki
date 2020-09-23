@@ -41,6 +41,7 @@
     * [Color computer 3](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Coco)
     * [TI99/4A](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/TI994A)
     * [Laser500](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Laser500)
+    * [CamputersLynx](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/CamputerLynx)
 
   * **Console**
     * [Super Nintendo SNES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
