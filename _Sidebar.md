@@ -40,6 +40,7 @@
     * [Mattel Aquarius](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MattelAquarius)
     * [Color computer 3](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Coco)
     * [TI99/4A](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/TI994A)
+    * [Laser500](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Laser500)
 
   * **Console**
     * [Super Nintendo SNES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
@@ -54,7 +55,6 @@
     * [Atari 2600](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/A2600)
     * [Atari 5200](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/A5200)
     * [Vectrex](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Vectrex)
-    * [TI99/4A](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/TI994A)
   * **Arcade**
     * [Jotego cores](https://github.com/jotego/jtbin/tree/master/sidi)
     * [CPS1 from Jotego](CPS1-from-Jotego)
