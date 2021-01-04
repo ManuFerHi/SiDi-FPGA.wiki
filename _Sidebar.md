@@ -26,6 +26,7 @@
     * [Commodore PET](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/PET2001)
     * [ZX Spectrum](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum)
     * [Speccy 128K](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Speccy)
+    * [ZX Spectrum 48K Kyp](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum%2048K%20Kyp)
     * [ZX8X](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX8X)
     * [Amstrad CPC](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Amstrad%20CPC)
     * [MSX2](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MSX)
