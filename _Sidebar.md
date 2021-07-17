@@ -43,6 +43,7 @@
     * [TI99/4A](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/TI994A)
     * [Laser500](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Laser500)
     * [CamputersLynx](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/CamputerLynx)
+    * [PC](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Next186)
 
   * **Console**
     * [Super Nintendo SNES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
