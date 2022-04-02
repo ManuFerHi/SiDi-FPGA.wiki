@@ -34,6 +34,7 @@
     * [BBC Micro](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/BBC)
     * [Oric Atmos](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Oric)
     * [Sinclair QL](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/QL)
+    * [Apple I](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/AppleI)
     * [Apple Macintosh](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Plus_too)
     * [Apple IIe](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/AppleIIe)
     * [Sam Coupe](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Sam%20Coupe)
