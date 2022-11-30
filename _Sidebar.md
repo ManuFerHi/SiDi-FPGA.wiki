@@ -45,6 +45,7 @@
     * [Laser500](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Laser500)
     * [CamputersLynx](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/CamputerLynx)
     * [PC](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Next186)
+    * [ELan Enterprise](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Elan%20Enterprise)
 
   * **Console**
     * [Super Nintendo SNES](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
