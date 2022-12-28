@@ -7,13 +7,13 @@ To set up your board, you will need:
 * The SiDi board itself.
 * A USB keyboard.
 * A micro USB phone charger, or a micro USB cable connected to a USB hub or computer, or a PSU 5V/2A with 2.1*5.5mm barrel connector.
-* A FAT-formatted SD or SDHC card, at least 1GB. (Recommended FAT32 format).
+* A FAT-formatted SD or SDHC card, at least 1GB (recommended FAT32 format).
 * A VGA screen and cable, or a TV with SCART input and cable.
 
 
 # 1. Prepare the SD card
 
-To set up your SiDi FPGA board for the first time, we recommend using the MENU core. Download the [MENU core](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release), rename it to **core.rbf** and place it in the root directory of your FAT-formatted SD card. 
+To set up your SiDi FPGA board for the first time, we recommend using the MENU core. Download the [MENU core](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release), rename it to **core.rbf** and place it in the root directory of your FAT-formatted SD card.
 
 # 2. Connect the Components
 
@@ -45,11 +45,11 @@ To upgrade the firmware:
 ### Core
 
 To install more cores:
-1. Go to the core section, download a **.rbf** file and copy it to your SD root.
-2. See the instructions of each core, many cores need extra files in the root directory (like rom files), if this is the case, download the necessary files and copy it to the SD root directory.
+1. Go to the Cores section, download a **.rbf** file and copy it into your SD root directory.
+2. Read the instructions of each core: many cores need extra files in the root directory (like ROM files), if this is the case, download the necessary files and copy it into the SD root directory.
 3. Insert the SD card into SiDi and power on.
-4. Now you can see in your Menu core the new cores available.
+4. Now you can see the new cores available in the Menu.
 
-If you don´t want a Menu core just delete it, and rename any core to **core.rbf** to make the default startup core.
+If you don't want a Menu core just delete it, and rename any core to **core.rbf** to make the default startup core.
 
-You can edit the **mist.ini** file to change some default options in firmware, see [mist.ini](https://github.com/mist-devel/mist-board/wiki/DocIni)
+You can edit the [mist.ini](https://github.com/mist-devel/mist-board/wiki/DocIni) file to change some default configuration options. 
