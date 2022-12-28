@@ -1,4 +1,4 @@
-The following explanations are not 100% exact; instead they are simplifying certain aspects to make the basic topics easily understandable.
+The following explanations are not 100% exact, instead they are simplifying certain aspects to make the basic topics easily understandable.
 
 # What is the SiDi board? #
 
