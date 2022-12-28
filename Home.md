@@ -7,6 +7,5 @@
 
   * [Getting started with your SiDi](GettingStarted)
   * [The board](TheBoard)
-  * [Visit the forum section (Spanish foro)](http://www.forofpga.es/viewforum.php?f=194)
 
 You can purchase a SiDi unit on my [online store](https://manuferhi.com/p/sidi).
