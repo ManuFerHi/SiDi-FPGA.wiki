@@ -79,7 +79,7 @@ Example tree view:
 |   |-- BombJack.rbf
 |   |-- BOMBJACK.ROM
 |   |-- Capcom SonSon Hardware [+s]
-|   |   |-- Sonsons_MiST.rbf
+|   |   |-- Sonsons.rbf
 |   |   `-- sonson.rom
 :   :
 |   |-- Jotego [+s]
