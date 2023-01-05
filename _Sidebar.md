@@ -62,6 +62,7 @@
     * [Vectrex](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Vectrex)
   * **Arcade**
     * [Arcade overview](Arcade-overview)
+    * [Prehistoric Isle SNK M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Prehisle)
     * [Alpha Denshi M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Alpha68k)
     * [Jotego cores](https://github.com/jotego/jtbin/tree/master/sidi)
     * [CPS1 from Jotego](CPS1-from-Jotego)
