@@ -16,7 +16,7 @@ mra -A -z /path/to/mame/roms Defender.mra
 
 This will create DEFENDER.ROM and "Defender (Red label).arc" files. Copy both of them next to the core's RBF (Defender.rbf in this case). But why do you need an ARC file? Some cores support more than one arcade machine, and the ARC file contains information about the hardware variant, and the ROM file to load. So instead of having 4 RBFs for the Defender-like hardware, there's only one RBF, and 4 ARC files.
 
-You can specify a number of MRA files to process in a batch:
+You can specify a number of MRA files to process in a batch.
 
 In Linux/MacOS shell, you can create ROMs and ARCs from several MRAs easily:
 
@@ -39,6 +39,7 @@ on Linux
 attrib +h Defender.rbf
 ```
 on Windows.
+
 
 Or simply hide all RBFs in one directory:
 ```
