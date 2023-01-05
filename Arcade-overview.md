@@ -1,5 +1,3 @@
-# Overview #
-
 This page documents how to setup the [Arcade cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade).
 They are all quite similar, just vary slightly in supported features.
 
