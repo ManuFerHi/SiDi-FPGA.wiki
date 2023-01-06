@@ -24,6 +24,7 @@
     * [Apple Macintosh](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Plus_too)
     * [Atari 800](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Atari800)
     * [Atari ST](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/AtariST)
+    * [Atari ST/STe (MiSTery)](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Mistery)
     * [BBC Micro](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/BBC)
     * [Camputers Lynx](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/CamputerLynx)
     * [Color Computer 3](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Coco)
@@ -33,7 +34,6 @@
     * [Commodore VIC20](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/VIC20)
     * [ELan Enterprise](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Elan%20Enterprise)
     * [Mattel Aquarius](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MattelAquarius)
-    * [Mistery / Atari ST/STe](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Mistery)
     * [MSX2](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MSX)
     * [MSX1](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MSX1)
     * [Next186 / PC](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Next186)
@@ -63,12 +63,13 @@
     
   * **Arcade**
     * [Arcade overview](Arcade-overview)
-    * [Prehistoric Isle SNK M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Prehisle)
     * [Alpha Denshi M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Alpha68k)
-    * [Jotego cores](https://github.com/jotego/jtbin/tree/master/sidi)
+    * [Bruno Silva cores](https://github.com/eubrunosilva/SiDi)
     * [CPS1 from Jotego](CPS1-from-Jotego)
     * [Gehstock cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Gehstock)
-    * [Bruno Silva collection for SiDi](https://github.com/eubrunosilva/SiDi)
+    * [Irem M72/ M84](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/IremM72)
+    * [Jotego cores](https://github.com/jotego/jtbin/tree/master/sidi)
+    * [Prehistoric Isle SNK M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Prehisle)
 
   ### Hardware add-ons
   * [Scart cable](ScartCable)
