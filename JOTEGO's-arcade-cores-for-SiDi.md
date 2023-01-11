@@ -4,7 +4,7 @@ The **JOTEGO** repository contains arcade hardware replicas for several FPGA pla
 
 All these cores are written by Jose Tejada (aka JOTEGO) with contributions from other developers as for the M68000, M6809 and Z80 CPUs, to name easy ones to spot. The source code for each system can be found in [JOTEGO's github account](https://github.com/jotego).
 
-Please consider supporting JOTEGO via [Patreon](https://patreon.com/jotego) or [Github](https://github.com/sponsors/jotego), it will be greatly appreciated!
+Please consider supporting JOTEGO via [Patreon](https://patreon.com/jotego), [PayPal](https://www.paypal.com/paypalme/topapate) or [Github](https://github.com/sponsors/jotego), it will be greatly appreciated!
 
 ### Resources
 - [JOTEGO's Arcade cores for SiDi](https://github.com/jotego/jtbin/tree/master/sidi)
