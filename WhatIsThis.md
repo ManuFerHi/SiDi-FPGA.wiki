@@ -1,8 +1,8 @@
-The following explanations are not 100% exact, instead they are simplifying certain aspects to make the basic topics easily understandable.
+_The following explanations simplify certain aspects to make the basic topics easily understandable._
 
 # What is the SiDi board? #
 
-The SiDi board is built around a so-called FPGA chip with "cores" written in HDL. So the question "what the SiDi board is" leads to the question "what an FPGA is".
+The SiDi board is built around a so-called FPGA chip with "cores" written in HDL. So the question "what the SiDi board is" leads to the question "what an FPGA is"?
 
 ## What is FPGA and this HDL it uses? ##
 
