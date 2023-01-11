@@ -1,10 +1,19 @@
+![JOTEGO logo](https://live.staticflickr.com/65535/52621163243_4c2793598e_o.jpg)
+
 The **JOTEGO** repository contains arcade hardware replicas for several FPGA platforms (including SiDi) and hundreds of arcade titles.
 
-All these cores are written by Jose Tejada (aka JOTEGO) with contributions from other developers, as for the M68000, M6809 and Z80 CPUs, to name easy ones to spot. The source code for each system can be found in [Jotego's github account](https://github.com/jotego).
+All these cores are written by Jose Tejada (aka JOTEGO) with contributions from other developers as for the M68000, M6809 and Z80 CPUs, to name easy ones to spot. The source code for each system can be found in [JOTEGO's github account](https://github.com/jotego).
 
 Please consider supporting JOTEGO via [Patreon](https://patreon.com/jotego) or [Github](https://github.com/sponsors/jotego), it will be greatly appreciated!
 
-Below is a list of some JOTEGO's arcade titles [available for SiDi](https://github.com/jotego/jtbin/tree/master/sidi):
+### Resources
+- [JOTEGO's Arcade cores for SiDi](https://github.com/jotego/jtbin/tree/master/sidi)
+- [MRA files](https://github.com/jotego/jtbin/tree/master/mra) (please check the [Arcade overview page](Arcade-overview) for more information) 
+- [MRA tool by Sebastien Delestaing / squidrpi](https://github.com/mist-devel/mra-tools-c/tree/master/release)
+
+###
+
+Below is a list of some JOTEGO's arcade titles [already playable on SiDi](https://github.com/jotego/jtbin/tree/master/sidi):
 
 | **Title** | **Hardware (core)** |
 |:----------|:--------------------|
@@ -102,7 +111,7 @@ Below is a list of some JOTEGO's arcade titles [available for SiDi](https://gith
 | Secret Agent (World revision 3) | Data East Midnight Resistance (jtslyspy) |
 | SectionZ | Capcom Section Z (jtsectnz) |
 | Shinobi (Set 6, World, S16A) [No Protection] | SEGA System 16 (jts16) |
-| Side Arms - Hyper Dyne (World, 861129) | jtsarms |
+| Side Arms - Hyper Dyne (World, 861129) | Capcom Commando (jtsarms) |
 | Sonic Boom (FD1094 317-0053) | SEGA System 16B (jts16b) |
 | Street Fighter (US, set 1) | Capcom 68000 (jtsf) |
 | Street Fighter Alpha Warriors Dreams (Euro 950727) | Capcom CPS2 (jtcps2) |
