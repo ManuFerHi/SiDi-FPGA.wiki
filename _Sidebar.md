@@ -63,7 +63,7 @@
     
   * **Arcade**
     * [Arcade overview](Arcade-overview)
-    * [JOTEGO cores (CPS1, CPS2, System 16 & more)](JOTEGO's-arcade-cores-for-SiDi)
+    * [JOTEGO cores](JOTEGO's-arcade-cores-for-SiDi)
     * [Gehstock cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Gehstock)
     * [Bruno Silva cores](https://github.com/eubrunosilva/SiDi)
     * [Alpha Denshi M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Alpha68k)   
