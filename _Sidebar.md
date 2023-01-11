@@ -63,12 +63,11 @@
     
   * **Arcade**
     * [Arcade overview](Arcade-overview)
-    * [Alpha Denshi M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Alpha68k)
-    * [Bruno Silva cores](https://github.com/eubrunosilva/SiDi)
-    * [CPS1 from Jotego](CPS1-from-Jotego)
+    * [JOTEGO cores (CPS1, CPS2, System 16 & more)](JOTEGO's-arcade-cores-for-SiDi)
     * [Gehstock cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Gehstock)
+    * [Bruno Silva cores](https://github.com/eubrunosilva/SiDi)
+    * [Alpha Denshi M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Alpha68k)   
     * [Irem M72/ M84](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/IremM72)
-    * [Jotego cores](https://github.com/jotego/jtbin/tree/master/sidi)
     * [Prehistoric Isle SNK M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Prehisle)
 
   ### Hardware add-ons
