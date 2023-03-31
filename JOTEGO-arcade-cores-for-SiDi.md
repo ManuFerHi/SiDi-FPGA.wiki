@@ -46,6 +46,7 @@ Below is a list of some JOTEGO's arcade titles [already playable on SiDi](https:
 | Capcom World (Japan) | Capcom Mitchell (jtpang) |
 | Captain Commando - World 911202 | Capcom CPS1 (jtcps1) |
 | Carrier Air Wing - World 901012 | Capcom CPS1 (jtcps1) |
+| Chelnov - Atomic Runner (World) | Data East Karnov (jtkarnov) |
 | Combat School (joystick) | Konami Contra (jtcomsc) |
 | Commando | Capcom Commando (jtcommnd) |
 | Contra (US - Asia, set 1) | Konami Contra (jtcontra) |
@@ -76,6 +77,7 @@ Below is a list of some JOTEGO's arcade titles [already playable on SiDi](https:
 | Heavy Barrel (World) | Data East MEC-M1 (jtninja) |
 | Hippodrome (US) | Data East MEC-M1 (jtcop) |
 | Hyper Sports | Konami 6908 (jtroadf) |
+| Karnov (US, Rev 6) | Data East Karnov (jtkarnov) |
 | Kicker | Konami 6908 (jtkicker) |
 | Knights of the Round - World 911127 | Capcom CPS1 (jtcps1) |
 | Konami's Ping-Pong | Konami Z80 (jtpinpon) |
@@ -92,7 +94,6 @@ Below is a list of some JOTEGO's arcade titles [already playable on SiDi](https:
 | MVP (set 2, US) (FD1094 317-0143) | SEGA System 16B (jts16b) |
 | MX5000 | Konami Contra (jtmx5k) |
 | Nemo - World 901130 | Capcom CPS1 (jtcps1) |
-| Out Run (sitdown-upright, Rev B) | SEGA Out Run (jtoutrun) |
 | Pang (World) | Capcom Mitchell (jtpang) |
 | Pang! 3 - Euro 950601 | Capcom CPS1 (jtcps1) |
 | Passing Shot (World, 2 Players) (FD1094 317-0080) | SEGA System 16B (jts16b) |
@@ -138,7 +139,6 @@ Below is a list of some JOTEGO's arcade titles [already playable on SiDi](https:
 | Track & Field | Konami 6809 (jttrack) |
 | Trick Trap (World) | Konami Contra (jtlabrun) |
 | Trojan (Romstar) | Capcom Section Z (jttrojan) |
-| Turbo Out Run (Out Run upgrade) (FD1094 317-0118) | SEGA Out Run (jtoutrun) |
 | U.N. Squadron - USA | Capcom CPS1 (jtcps1) |
 | Varth Operation Thunderstorm - World 920714 | Capcom CPS1 (jtcps1) |
 | Vigilante (World, Rev E) | Irem M75 (jtvigil) |
@@ -147,5 +147,6 @@ Below is a list of some JOTEGO's arcade titles [already playable on SiDi](https:
 | Willow - World | Capcom CPS1 (jtcps1) |
 | Wonder Boy III - Monster Lair (set 3, World, System 16B) (FD1094 317-0089) | SEGA System 16B (jts16b) |
 | Wonder Boy III - Monster Lair (set 6, World, System 16B) (8751 317-0098) | SEGA System 16B (jts16b) |
+| Wonder Planet (Japan) | Data East Karnov (jtkarnov) |
 | Wrestle War (set 3, World) (8751 317-0103) | SEGA System 16B (jts16b) |
 | Yie Ar Kung-Fu (program code I) | Konami 6809 (jtyiear) |
