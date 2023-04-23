@@ -68,6 +68,7 @@
     * [Bruno Silva cores](https://github.com/eubrunosilva/SiDi)
     * [Alpha Denshi M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Alpha68k)   
     * [Irem M72/ M84](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/IremM72)
+    * [Irem M92](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/IremM92)
     * [Prehistoric Isle SNK M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Prehisle)
 
   ### Hardware add-ons
