@@ -1,5 +1,6 @@
 # Firmware files #
-The SiDi board is compatible with MiST firmware: 
+The SiDi board is fully compatible with the MiST firmware available here:
+
 https://github.com/mist-devel/mist-binaries/tree/master/firmware
 
 The firmware comes in two formats:
@@ -9,9 +10,9 @@ The firmware comes in two formats:
 
 These are required for the various ways to update the firmware. Three methods to do so exist:
 
-  * Update via OSD: this is the easiest way and is recommended, but requires a working firmware already present on the board.
-  * Update via SAM-BA: this requires a micro USB cable and it is a bit tricky, but it works even if there's no working firmware on the board. This can thus be used for emergency flashing, e.g. after an unsuccessful flash attempt.
-  * Update via JTAG: this is the fastest approach but needs a special JTAG interface. This is mainly used during development, but can also be used for emergency flashing.
+  * **Update via OSD**: this is the easiest way and is recommended, but requires a working firmware already present on the board.
+  * **Update via SAM-BA**: this requires a micro USB cable and it is a bit tricky, but it works even if there's no working firmware on the board. This can thus be used for emergency flashing, e.g. after an unsuccessful flash attempt.
+  * **Update via JTAG**: this is the fastest approach but needs a special JTAG interface. This is mainly used during development, but can also be used for emergency flashing, e.g. due to a broke firmware.
 
 # Can I brick my SiDi with this? #
 
@@ -21,9 +22,9 @@ No, with a flash update you cannot bring the SiDi into a state where it cannot b
 
 The easiest way to update the firmware of IO controller is via the OSD menu of the Menu core:
 
-  1. Place the _firmware.upg_ on the SD card (rename the file if needed)
+  1. Place the _firmware.upg_ on the SD card (rename the file removing the timestamp if needed)
   1. Boot into the Menu core
-  1. Open the OSD (F12) press the right key for the "Firmware" section
+  1. Open the OSD (F12) press the right key and select "Firmware & Core"
   1. Press _Update_ and select _Yes_
   1. The update will take about 5 seconds
   1. The new firmware will reboot automatically
@@ -36,15 +37,9 @@ The following steps are necessary to update the SiDi firmware under Windows:
 
   1. Install [Atmel SAM-BA for Windows](http://www.atmel.com/tools/ATMELSAM-BAIN-SYSTEMPROGRAMMER.aspx) on your PC
   1. Switch the board off and remove the SD card
-  1. Close the JP1 jumper
-    * on early dev boards: next to the three push buttons
-    * on the series boards: next to the Atmel ARM controller
-    * be careful not to confuse it with switch DIP 1 (which will have no effect)
-    * on most boards JP1 is not wired - it needs to be bridged with a wire
-  1. Switch the board on, wait 10 seconds and switch it off again. The SAM-BA boot loader is now installed
-  1. Remove the jumper and connect the board to the PC using a USB cable
-    * on early dev boards: use a normal cable connected to the square USB plug next to the three push buttons
-    * on the series boards: use a micro usb cable connected to the micro usb power input (the PC will then also power the board)
+  1. Close the FLASH jumper
+  1. Switch the board on, wait 10 seconds and switch it off again: the SAM-BA boot loader is now installed
+  1. Remove the jumper and connect the board to the PC using a micro USB cable
   1. Power the board on. The PC should recognize the board and install a COM port for it (it will display the COM port number)
   1. Start SAM-BA on the PC. Select the COM device and set board type to _at91sam7s256-ek_ as depicted below
 
@@ -56,7 +51,7 @@ The following steps are necessary to update the SiDi firmware under Windows:
 ![https://raw.githubusercontent.com/wiki/mist-devel/mist-board/mist_samba2.jpg](https://raw.githubusercontent.com/wiki/mist-devel/mist-board/mist_samba2.jpg)
 
   1. Select _yes_ when being asked if you want to unlock the flash regions
-  1. Select the MiST firmware file _firmware.bin_ under _Send_ _File_ _Name_ and hit the _Send_ _File_ button
+  1. Select the firmware file _firmware.bin_ under _Send_ _File_ _Name_ and hit the _Send_ _File_ button
   1. The new firmware will now be flashed
   1. Say _No_ when being asked whether you want lock the involved flash regions
   1. Power the board off, disconnect the USB cable, insert the SD card
@@ -68,4 +63,4 @@ Some people have problems to get the Linux version of SAM-BA to work. Instead Sa
 
 # Updating firmware in Windows 10 #
 
-SAM-BA does not yet work with Win10, but the Linux method works by setting up a VirtualBox virtual machine and configuring it to access the physical USB port connected to the MiST. It should appear in the USB device list as "Atmel Corp. at91sam SAMBA bootloader". If successful the device should be visible in Linux; you can verify it by typing "dmesg | grep tty", and it shoud appear as something like "ttyACM0: USB ACM device". The rest of the process is identical to the Linux approach above.
+SAM-BA does not yet work with Win10, but the Linux method works by setting up a VirtualBox virtual machine and configuring it to access the physical USB port connected to the SiDi. It should appear in the USB device list as "Atmel Corp. at91sam SAMBA bootloader". If successful the device should be visible in Linux; you can verify it by typing "dmesg | grep tty", and it shoud appear as something like "ttyACM0: USB ACM device". The rest of the process is identical to the Linux approach above.
