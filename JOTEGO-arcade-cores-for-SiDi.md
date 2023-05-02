@@ -13,7 +13,7 @@ Please consider supporting JOTEGO via [Patreon](https://patreon.com/jotego), [Pa
 
 ###
 
-Below is a list of some JOTEGO's arcade titles [already playable on SiDi](https://github.com/jotego/jtbin/tree/master/sidi):
+Below is a list of *some* arcade games [playable on SiDi](https://github.com/jotego/jtbin/tree/master/sidi) with publicly available JOTEGO cores:
 
 | **Title** | **Hardware (core)** |
 |:----------|:--------------------|
@@ -104,6 +104,7 @@ Below is a list of some JOTEGO's arcade titles [already playable on SiDi](https:
 | Quiz & Dragons Capcom Quiz Game - USA 920701 | Capcom CPS1 (jtcps1) |
 | Quiz Nanairo Dreams Nijiirochou no Kiseki (Japan 96086) | Capcom CPS2 (jtcps2) |
 | Quiz Tonosama no Yabou 2 Zenkoku-ban - Japan 950123 | Capcom CPS1 (jtcps1) |
+| Rastan (World Rev 1) | TAITO 68000 (jtrastan) |
 | Riot City (Japan) | SEGA System 16B (jts16b) |
 | Road Fighter (set 1) | Konami 6908 (jtroadf) |
 | Robocop (World revision 4) | Data East MEC-M1 (jtcop) |
