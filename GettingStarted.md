@@ -6,7 +6,7 @@ To set up your board you will need:
 
 * the SiDi board itself
 * a USB keyboard
-* a micro USB phone charger, or a micro USB cable connected to a USB hub or computer, or a PSU 5V/2A with 2.1*5.5mm barrel connector
+* a micro USB phone charger, or a micro USB cable connected to a USB hub or computer, or a PSU 5V/2A with 2.1x5.5mm barrel connector
 * a FAT-formatted SD or SDHC card, at least 1GB (recommended FAT32 format).
 * a VGA screen and cable, or a TV with SCART input and a VGA <-> SCART cable.
 
