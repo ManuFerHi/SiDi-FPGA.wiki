@@ -1,6 +1,6 @@
 ![](https://github.com/ManuFerHi/SiDi-FPGA/blob/master/Pics/IMG_20191027_000304.jpg)
 
-# Main Components #
+# Main components #
 
   * Altera Cyclone IV EP4CE22 FPGA
   * 32 Megabytes 16 bit SDRAM
@@ -8,22 +8,22 @@
   * MAX3421E USB host controller
   * TUSB2046 USB HUB
 
-# External Connectors, buttons and LEDs #
+# External connectors, buttons and LEDs #
 
   * 4 USB host ports
   * Analog VGA output with 3\*6 bits colour depth
   * Analog DIN9 RGB output with 3\*6 bits colour depth
   * Stereo analog audio output
   * Audio input for tape loading
-  * Micro USB for Power Supply and IO Controller flash update
+  * Micro USB for power supply and IO controller flash update
   * 2.1x5.5mm barrel plug for power supply
-  * MicroSD Card slot
-  * 3 LEDs (Power, FPGA and IO Controller)
+  * Micro SD Card slot
+  * 3 LEDs (Power, FPGA and IO controller)
   * Reset button
-  * Power Switch
+  * Power switch
 
-# Internal Connectors, switches and jumpers #
+# Internal connectors, switches and jumpers #
 
-  * 1 Flash Jumper for IO Controller flash update via Micro USB
+  * 1 Flash Jumper for IO controller flash update via Micro USB
   * FPGA JTAG connector for FPGA development and debugging
-  * FPGA Expansion connector for MIDI/RS232/Debugging/...
+  * FPGA Expansion connector for MIDI/RS232/Debugging...
