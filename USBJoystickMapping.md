@@ -24,7 +24,7 @@ All HID joysticks, joypads etc. connected to SiDi refer to an instance of this v
 
 ## Overriding the default mapping 
 
-This default mapping can be overidden by entering a line like the one below in MIST.INI, MISTCFG.INI or [CORENAME].CFG files:
+Default mapping can be overidden by entering a line like the one below in MIST.INI, MISTCFG.INI or [CORENAME].CFG files:
 
 ```
 joystick_remap=0584,2060,1,2,4,8,10,20,20,8,400,800,40,80
