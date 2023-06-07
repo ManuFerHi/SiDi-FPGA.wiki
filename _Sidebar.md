@@ -64,6 +64,7 @@
   * **Arcade**
     * [Arcade overview](Arcade-overview)
     * [JOTEGO cores](JOTEGO-arcade-cores-for-SiDi)
+    * [SNK NeoGeo core](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Neogeo)
     * [Gehstock cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Gehstock)
     * [Bruno Silva cores](https://github.com/eubrunosilva/SiDi)
     * [Alpha Denshi M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Alpha68k)   
