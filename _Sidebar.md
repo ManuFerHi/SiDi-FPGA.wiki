@@ -42,6 +42,7 @@
     * [Sinclair QL](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/QL)
     * [Speccy 128K](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Speccy)
     * [TI99/4A](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/TI994A)
+    * [Videoton TVC](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Videoton%20TVC)
     * [VTech Laser 500](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Laser500)
     * [ZX Spectrum](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum)
     * [ZX Spectrum 48K Kyp](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum%2048K%20Kyp)
