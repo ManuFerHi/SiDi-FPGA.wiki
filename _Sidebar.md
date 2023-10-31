@@ -72,6 +72,7 @@
     * [Irem M72/M84](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/IremM72)
     * [Irem M92](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/IremM92)
     * [Prehistoric Isle SNK M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Prehisle)
+    * [JTKiwi](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/JTKiwi)
 
   ### Hardware add-ons
   * [Scart cable](ScartCable)
