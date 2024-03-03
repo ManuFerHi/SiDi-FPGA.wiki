@@ -1,8 +1,9 @@
 # Firmware files #
 The SiDi board is fully compatible with the MiST firmware available here:
 
-SiDi - https://github.com/mist-devel/mist-binaries/tree/master/firmware
-SiDi128 - https://github.com/mist-devel/mist-binaries/tree/master/firmware_SiDi128
+SiDi - https://github.com/mist-devel/mist-binaries/tree/master/firmware  
+SiDi128 - https://github.com/mist-devel/mist-binaries/tree/master/firmware_SiDi128  
+
 The firmware comes in two formats:
 
   * **firmware.bin** is the raw binary of the firmware. This can be uploaded to the SiDi board using special flashers
