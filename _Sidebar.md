@@ -2,6 +2,7 @@
 *  **SiDi User Guide**
    * [What is it?](WhatIsThis)
    * [Board overview SiDi](TheBoard)
+   * [Board overview SiDi128](TheBoard2)
    * [Peripherals](Peripherals)
    * [Joystick mapping](USBJoystickMapping)
    * [Tested Monitors](VGAmonitors)
