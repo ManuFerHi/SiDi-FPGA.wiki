@@ -63,7 +63,7 @@
     * [SNES Super Nintendo / Super Famicom](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
     * [Vectrex](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Vectrex)
     * [Videopac/Odyssey](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/VIDEOPAC)
-    * [SNK NeoGeo core](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Neogeo)
+    * [NeoGeo](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NEOGEO)
     
   * **Arcade**
     * [Arcade overview](Arcade-overview)
