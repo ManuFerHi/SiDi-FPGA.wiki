@@ -1,7 +1,7 @@
 ### [Home](https://github.com/ManuFerHi/SiDi-FPGA/wiki)
 *  **SiDi User Guide**
    * [What is it?](WhatIsThis)
-   * [Board overview](TheBoard)
+   * [Board overview SiDi](TheBoard)
    * [Peripherals](Peripherals)
    * [Joystick mapping](USBJoystickMapping)
    * [Tested Monitors](VGAmonitors)
