@@ -39,9 +39,10 @@ These wireless combo devices are known to work:
 | Logitech  | K400 and K400r  | [image](http://imgur.com/HqIGIjD.jpg) |
 | Rapoo     | E2000P and 8000 | [image](http://imgur.com/r7sbwDA.jpg) |
 
-# Classic joysticks (only for MiSTica) #
+# Classic joysticks (only for SiDi128) #
 
-Two classic C64/Atari/Amiga style joysticks with standard DB9 connector are fully supported. Two fire buttons are also available on systems that support this. The joystick ports are provided with up to 100mA each so that auto fire functions and LEDs are supposed to work as expected.
+Port A is a Genesis / Megadrive 6 button compatible pinout.
+Port B is a Genesis/Amiga mode selectable compatible pinout (support Atari/Amiga 9pin mouse).
 
 Not supported on these ports are mice (Atari ST nor Amiga mice), light guns or analog paddles.
 
@@ -73,8 +74,6 @@ This list is not exhaustive, but should give you an idea of which controllers wo
 
 A real Atari ST has two Atari style joystick ports. Port 0 is used for the mouse and port 1 is used for the joystick. If two joysticks are required the user has to unplug the mouse and use a second joystick in port 0.
 
-The MiSTica board also has two such connectors, we call them the "physical joystick ports". Since the mouse is connected via USB to the board, both physical ports can be used for classic Atari style joysticks.
-
 If you connect a classic Atari joystick to physical port 1 you can play single-player games. If you connect instead a USB joystick you can also play single-player games.
 
 If you connect two USB joysticks, or one USB joystick and one classic Atari joystick to physical port 1, you can play two-player games. The USB joystick will then become the "primary" joystick.
@@ -85,8 +84,8 @@ If you plug more than two joysticks the additional ones behave like they were co
 
 Mini SD cards (<=2GB) as well as SDHC cards (>2GB) are supported. The use of a 1GB card of a well-known brand is recommended.
 
-The card has to be FAT formatted. If in doubt use a Windows PC or even better a device like a digital camera to format the card.
-SD cards >32GB can be used with FAT32 file system, formatted with utilities like [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/) or similar.
+The card has to be FAT or exFAT formatted. If in doubt use a Windows PC or even better a device like a digital camera to format the card.
+SD cards >32GB can be used with FAT32 or exFAT file system, formatted with utilities like [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/) or similar.
 
 # VGA screens #
 
