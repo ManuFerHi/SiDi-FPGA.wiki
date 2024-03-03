@@ -15,7 +15,7 @@
     * [Joy/Keyboard/On-board Shortcuts](JoystickShortcuts)
   ### Cores
 
-   * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/release)
+   * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/)
   * **Computer**
     * [Acorn Archimedes](CoreDocArchimedes)
     * [Amiga](CoreDocAmiga)
@@ -53,6 +53,7 @@
     * [Astrocade](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Astrocade)
     * [Atari 2600](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/A2600)
     * [Atari 5200](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/A5200)
+    * [Atari 7800](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/A7800)
     * [ColecoVision](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/COLECOVISION)
     * [GameBoy](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GAMEBOY)
     * [Genesis / Megadrive](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GENESIS)
@@ -62,6 +63,7 @@
     * [SNES Super Nintendo / Super Famicom](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
     * [Vectrex](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Vectrex)
     * [Videopac/Odyssey](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/VIDEOPAC)
+    * [SNK NeoGeo core](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Neogeo)
     
   * **Arcade**
     * [Arcade overview](Arcade-overview)
