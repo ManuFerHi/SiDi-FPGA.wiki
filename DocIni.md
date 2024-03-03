@@ -6,13 +6,21 @@ Overall the file should contain a "mist" tag at the top:
 
 ```
 [mist]
+usb_storage=0                  ; set to 1 to allow accessing the SD Card via the USB port (only for Linux, SiDi FS, SiDi128 HS)
+joystick_db9_md=0              ; 0 - MegaDrive pad disabled, 1 - enabled, 2 - auto-detect after reset (only for SiDi128)
+csync_disable=0                ; set to 1 to output separate hsync and vsync in 15kHz
 keyrah_mode=0
-scandoubler_disable=0
-mouse_boot_mode=0
-joystick_ignore_hat=0
+scandoubler_disable=0          ; set to 1 to run supported cores in 15kHz
+mouse_boot_mode=0              ; set to 1 if a mouse does not work well
+joystick_disable_swap=0        ; set to to disable the automatic swapping of joystick 0 and joystick 1
+joystick_emu_fixed_index=0     ; set to 1 for always emulating the first two joystick via keyboard
+joystick_autofire_combo=0      ; set to 0 for LCTRL+LALT+KP0, 1 for LCTRL+LALT+TAB, 2 for disable autofire toggle
+joystick_dead_range=4          ; set to 0 to disable analogue joystick dead range (useful for paddles)
+joystick_ignore_hat=0          ; set to 1 if having issues on gamepads with 'POV hat'
 joystick_ignore_osd=0
-joystick_disable_shortcuts=0
+joystick_disable_shortcuts=0   ; set to 1 to remove joystick -> keyboard commands 
 joystick0_prefer_db9=0
+mouse_speed=100                ; set to scale mouse speed (in percentage, default is 100%)
 key_menu_as_rgui=0
 reset_combo=0
 ypbpr=0
