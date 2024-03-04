@@ -55,6 +55,7 @@
     * [Atari 5200](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/A5200)
     * [Atari 7800](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/A7800)
     * [ColecoVision](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/COLECOVISION)
+    * [GBA](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GBA)
     * [GameBoy](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GAMEBOY)
     * [Genesis / Megadrive](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GENESIS)
     * [Master System](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SMS)
