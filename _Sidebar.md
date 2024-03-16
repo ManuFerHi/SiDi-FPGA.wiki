@@ -61,6 +61,7 @@
     * [Master System](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SMS)
     * [NES Nintendo Entertainment System](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NES)
     * [PC-Engine / SuperGrafx](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/PCE)
+    * [PSX / Playstation](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/PSX)
     * [SNES Super Nintendo / Super Famicom](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
     * [Vectrex](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Vectrex)
     * [Videopac/Odyssey](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/VIDEOPAC)
