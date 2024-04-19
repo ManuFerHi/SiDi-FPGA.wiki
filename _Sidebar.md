@@ -28,6 +28,7 @@
     * [Atari ST/STe (MiSTery)](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Mistery)
     * [BBC Micro](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/BBC)
     * [Camputers Lynx](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/CamputerLynx)
+    * [Coleco Adam](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Adam)
     * [Color Computer 3](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Coco)
     * [Commodore 16](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/C16)
     * [Commodore 64](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/C64)
