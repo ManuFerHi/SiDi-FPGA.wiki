@@ -44,8 +44,6 @@ These wireless combo devices are known to work:
 Port A is a Genesis / Megadrive 6 button compatible pinout.
 Port B is a Genesis/Amiga mode selectable compatible pinout (support Atari/Amiga 9pin mouse).
 
-Not supported on these ports are mice (Atari ST nor Amiga mice), light guns or analog paddles.
-
 # USB joysticks and gamepads #
 
 USB joysticks and gamepads are not trivial to connect: the status reports they send vary from device to device. The SiDi firmware supports many of them, but not all. Chances are better with cheap and/or simple devices.
@@ -70,7 +68,7 @@ This list is not exhaustive, but should give you an idea of which controllers wo
 *The N64 gamepad replica can act as an analog joystick.
 
 
-## USB vs. Atari style joysticks using more than two joysticks (only for MiSTica) ##
+## USB vs. Atari style joysticks using more than two joysticks ##
 
 A real Atari ST has two Atari style joystick ports. Port 0 is used for the mouse and port 1 is used for the joystick. If two joysticks are required the user has to unplug the mouse and use a second joystick in port 0.
 
