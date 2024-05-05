@@ -1,19 +1,5 @@
 # Current core status #
+https://github.com/ManuFerHi/SiDi-FPGA/blob/master/readme.md
 
 
 
-
-# Computers #
-
-| **System** | **Docs** | **Binary URL** | **Core Project** |
-|:-----------|:---------|:---------------|:-----------------|
-
-# Consoles #
-
-| **System** | **Docs** | **Binary URL** | **Core Project** |
-|:-----------|:---------|:---------------|:-----------------|
-
-# Arcade #
-
-| **System** | **Docs** | **Binary URL** | **Core Project** |
-|:-----------|:---------|:---------------|:-----------------|
