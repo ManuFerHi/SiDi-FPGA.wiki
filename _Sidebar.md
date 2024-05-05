@@ -13,6 +13,7 @@
   * **User Guides of SiDi cores**
     * [Current status](CoreStatus)
     * [Joy/Keyboard/On-board Shortcuts](JoystickShortcuts)
+    * [Sd setup](sdsetup)
   ### Cores
 
    * [Menu](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/menu/)
