@@ -11,7 +11,7 @@
    * [Troubleshooting](Troubleshooting)
    * [Projects it is based on](ContriButions)
   * **User Guides of SiDi cores**
-    * [Current status](CoreStatus)
+    * [Current status](https://github.com/ManuFerHi/SiDi-FPGA/blob/master/readme.md)
     * [Joy/Keyboard/On-board Shortcuts](JoystickShortcuts)
     * [Sd setup](sdsetup)
   ### Cores
