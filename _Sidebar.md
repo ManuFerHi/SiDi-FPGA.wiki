@@ -60,6 +60,7 @@
     * [GBA](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GBA)
     * [GameBoy](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GAMEBOY)
     * [Genesis / Megadrive](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/GENESIS)
+    * [Intellivision](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Intellivison)
     * [Master System](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SMS)
     * [Nuked - SMS](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NukedSMS)
     * [NES Nintendo Entertainment System](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NES)
