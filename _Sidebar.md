@@ -35,7 +35,7 @@
     * [Commodore 64](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/C64)
     * [Commodore PET](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/PET2001)
     * [Commodore VIC20](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/VIC20)
-    * [ELan Enterprise](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Elan%20Enterprise)
+    * [ELan Enterprise](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ElanEnterprise)
     * [Mattel Aquarius](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MattelAquarius)
     * [MSX2](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MSX)
     * [MSX1](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/MSX1)
