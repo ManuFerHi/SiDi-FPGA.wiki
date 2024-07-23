@@ -70,12 +70,12 @@
     * [SNES Super Nintendo / Super Famicom](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/SNES)
     * [Vectrex](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Vectrex)
     * [Videopac/Odyssey](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/VIDEOPAC)
-    * [NeoGeo](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Neogeo)
+    * [NeoGeo](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NEOGEO)
     
   * **Arcade**
     * [Arcade overview](Arcade-overview)
     * [JOTEGO cores](JOTEGO-arcade-cores-for-SiDi)
-    * [SNK NeoGeo core](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Neogeo)
+    * [SNK NeoGeo core](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/NEOGEO)
     * [Gehstock cores](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Gehstock)
     * [Bruno Silva cores](https://github.com/eubrunosilva/SiDi)
     * [Alpha Denshi M68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Arcade/Alpha68k)   
