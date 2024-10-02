@@ -50,6 +50,8 @@
     * [VTech Laser 500](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Laser500)
     * [ZX Spectrum](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum)
     * [ZX Spectrum 48K Kyp](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX%20Spectrum%2048K%20Kyp)
+    * [ZX Spectrum Next](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZXSpectrum_Next)
+    * [ZX Spectrum TSConf](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/TSConf)
     * [ZX8X](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX8X)
  
   * **Console**
