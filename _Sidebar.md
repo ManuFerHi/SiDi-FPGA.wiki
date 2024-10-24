@@ -21,6 +21,7 @@
     * [Acorn Archimedes](CoreDocArchimedes)
     * [Amiga](CoreDocAmiga)
     * [Amstrad CPC](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Amstrad%20CPC)
+    * [Amstrad PCW](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/AmstradPCW)
     * [Apple I](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/AppleI)
     * [Apple IIe](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/AppleIIe)
     * [Apple Macintosh](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/Plus_too)
