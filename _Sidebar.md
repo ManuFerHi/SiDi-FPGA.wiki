@@ -54,7 +54,8 @@
     * [ZX Spectrum Next](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZXSpectrum_Next)
     * [ZX Spectrum TSConf](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/TSConf)
     * [ZX8X](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/ZX8X)
- 
+    * [X68000](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Computer/X68000)
+
   * **Console**
     * [Astrocade](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/Astrocade)
     * [Atari 2600](https://github.com/ManuFerHi/SiDi-FPGA/tree/master/Cores/Console/A2600)
